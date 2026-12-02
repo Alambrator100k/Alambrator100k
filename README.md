@@ -1,6 +1,8 @@
 <div align="center">
 
-# 👑 ALAMBRATOR | أيمن أبوزيد
+<img src="https://raw.githubusercontent.com/Alambrator100k/Alambrator100k/main/assets/header.svg" alt="ALAMBRATOR" width="100%"/>
+
+# 👑 أيمن أبوزيد | ALAMBRATOR
 
 ### مطوّر برمجيات صغير بحلم كبير: أحوّل أي فكرة لمشروع حقيقي
 
@@ -15,7 +17,7 @@
 
 </div>
 
----
+<div align="center"><img src="https://raw.githubusercontent.com/Alambrator100k/Alambrator100k/main/assets/divider.svg" width="100%" alt=""/></div>
 
 ## 🧠 من أنا | About
 
@@ -25,11 +27,15 @@
 
 *I'm ALAMBRATOR (Ayman Abu Zeid): a self-taught developer from Borg El Arab, Egypt. I build web tools, apps and study platforms, and I turn ideas into real projects.*
 
+## 💻 الإمبراطور في سطر أوامر | The Console
+
+<div align="center"><img src="https://raw.githubusercontent.com/Alambrator100k/Alambrator100k/main/assets/terminal.svg" alt="ALAMBRATOR console" width="100%"/></div>
+
 ## 🛠️ التقنيات | Tech
 
 `Python` · `JavaScript` · `HTML5` · `CSS3` · `Java` · `Android` · `Sketchware` · `Termux` · `MediaPipe` · `MathJax` · `Chart.js` · `PWA`
 
----
+<div align="center"><img src="https://raw.githubusercontent.com/Alambrator100k/Alambrator100k/main/assets/divider.svg" width="100%" alt=""/></div>
 
 ## 🚀 أبرز المشاريع | Featured
 
@@ -42,7 +48,7 @@
 | 🧮 **[ALAMBRATOR Math Academy](https://alambrator100k.github.io/-MATH-MASTER/)** | أكاديمية رياضيات تفاعلية بمعادلات MathJax |
 | 👨‍💻 **[السيرة الذاتية Pro](https://alambrator100k.github.io/Ayman-Abu-Zeid-3/)** | موقعي الشخصي كمطور ومهتم بالأمن السيبراني |
 
----
+<div align="center"><img src="https://raw.githubusercontent.com/Alambrator100k/Alambrator100k/main/assets/divider.svg" width="100%" alt=""/></div>
 
 ## 📂 المشاريع حسب الفكرة | Projects by theme
 
@@ -120,7 +126,7 @@
 
 > ⚠️ مشاريع الأمن هنا للتعليم والتوعية فقط ببيانات وهمية. الحماية ببساطة: حمّل من المتاجر الرسمية وراجع الصلاحيات 🛡️
 
----
+<div align="center"><img src="https://raw.githubusercontent.com/Alambrator100k/Alambrator100k/main/assets/divider.svg" width="100%" alt=""/></div>
 
 <div align="center">
 
@@ -129,3 +135,20 @@
 **ALAMBRATOR** 👑 · [alambrator100k.github.io](https://alambrator100k.github.io/)
 
 </div>
+
+<div align="center"><img src="https://raw.githubusercontent.com/Alambrator100k/Alambrator100k/main/assets/divider.svg" width="100%" alt=""/></div>
+
+## 📊 إحصائيات حية | Live Stats
+
+<div align="center">
+
+<img height="170" alt="stats" src="https://github-readme-stats.vercel.app/api?username=Alambrator100k&show_icons=true&hide_border=true&bg_color=0d0d12&title_color=ef4444&icon_color=fbbf24&text_color=e5e7eb&ring_color=ef4444" />
+<img height="170" alt="langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alambrator100k&layout=compact&hide_border=true&bg_color=0d0d12&title_color=ef4444&text_color=e5e7eb" />
+
+<img alt="streak" src="https://streak-stats.demolab.com?user=Alambrator100k&hide_border=true&background=0d0d12&ring=ef4444&fire=fbbf24&currStreakLabel=fbbf24&sideLabels=ef4444&currStreakNum=ffffff&sideNums=ffffff&dates=9ca3af" />
+
+</div>
+
+<div align="center"><img src="https://raw.githubusercontent.com/Alambrator100k/Alambrator100k/main/assets/divider.svg" width="100%" alt=""/>
+
+<sub>👑 ALAMBRATOR · This is not the end, it is the beginning</sub></div>
