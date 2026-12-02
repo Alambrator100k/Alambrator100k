@@ -142,8 +142,6 @@
 
 <div align="center">
 
-<img height="170" alt="stats" src="https://github-readme-stats.vercel.app/api?username=Alambrator100k&show_icons=true&hide_border=true&bg_color=0d0d12&title_color=ef4444&icon_color=fbbf24&text_color=e5e7eb&ring_color=ef4444" />
-<img height="170" alt="langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alambrator100k&layout=compact&hide_border=true&bg_color=0d0d12&title_color=ef4444&text_color=e5e7eb" />
 
 <img alt="streak" src="https://streak-stats.demolab.com?user=Alambrator100k&hide_border=true&background=0d0d12&ring=ef4444&fire=fbbf24&currStreakLabel=fbbf24&sideLabels=ef4444&currStreakNum=ffffff&sideNums=ffffff&dates=9ca3af" />
 
