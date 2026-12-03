@@ -50,6 +50,35 @@
 
 <div align="center"><img src="https://raw.githubusercontent.com/Alambrator100k/Alambrator100k/main/assets/divider.svg" width="100%" alt=""/></div>
 
+<div align="center"><img src="https://raw.githubusercontent.com/Alambrator100k/Alambrator100k/main/assets/divider.svg" width="100%" alt=""/></div>
+
+## المواقع الجديدة والمتطورة | New & Upgraded
+
+> آخر شغل على المواقع: مواقع جديدة بالكامل، ومواقع اتبنت واتطورت من جديد.
+
+### مواقع جديدة
+
+| المستودع | العرض | الوصف |
+|---|---|---|
+| [`web2app-studio`](https://github.com/Alambrator100k/web2app-studio) | [تجربة مباشرة](https://alambrator100k.github.io/web2app-studio/) | Web2App Studio: حوّل أي رابط لتطبيق حقيقي، PWA قابل للتثبيت ومشروع أندرويد كامل |
+| [`Featured-text`](https://github.com/Alambrator100k/Featured-text) | [تجربة مباشرة](https://alambrator100k.github.io/Featured-text/) | النصوص المميز: ١٩ أداة عربية للنصوص في مكان واحد |
+| [`py`](https://github.com/Alambrator100k/py) | [تجربة مباشرة](https://alambrator100k.github.io/py/) | بايثون ستوديو: محرر وتشغيل بايثون حقيقي داخل المتصفح |
+| [`html`](https://github.com/Alambrator100k/html) | [تجربة مباشرة](https://alambrator100k.github.io/html/) | محرر الأكواد الإبداعي: HTML وCSS وJS بمعاينة حية |
+| [`English4Dev`](https://github.com/Alambrator100k/English4Dev) | [تجربة مباشرة](https://alambrator100k.github.io/English4Dev/) | تعلم الإنجليزية للمبرمجين: دروس وألعاب وخطة يومية |
+| [`Collect-image-information-1`](https://github.com/Alambrator100k/Collect-image-information-1) | [تجربة مباشرة](https://alambrator100k.github.io/Collect-image-information-1/) | كاشف الصور: استخراج بيانات الصور والموقع وتنظيفها على جهازك |
+
+### مواقع اتطورت من جديد
+
+| المستودع | العرض | الوصف |
+|---|---|---|
+| [`hand-filter-1pro`](https://github.com/Alambrator100k/hand-filter-1pro) | [تجربة مباشرة](https://alambrator100k.github.io/hand-filter-1pro/) | VisionVerse Pro: الذكاء البصري وتتبع اليد بالكاميرا |
+| [`Image-ascii`](https://github.com/Alambrator100k/Image-ascii) | [تجربة مباشرة](https://alambrator100k.github.io/Image-ascii/) | استوديو ASCII: حوّل الصور والفيديو والكاميرا لفن ASCII |
+| [`Religious-question-game`](https://github.com/Alambrator100k/Religious-question-game) | [تجربة مباشرة](https://alambrator100k.github.io/Religious-question-game/) | رمضان كويز: لعبة أسئلة دينية جماعية بعجلة ومؤقت ونقاط |
+| [`My-projects`](https://github.com/Alambrator100k/My-projects) | [تجربة مباشرة](https://alambrator100k.github.io/My-projects/) | مكتبة مشاريع ALAMBRATOR منظمة في مجموعات |
+| [`as`](https://github.com/Alambrator100k/as) | [تجربة مباشرة](https://alambrator100k.github.io/as/) | الامبراطور: الموقع الشخصي |
+
+<div align="center"><img src="https://raw.githubusercontent.com/Alambrator100k/Alambrator100k/main/assets/divider.svg" width="100%" alt=""/></div>
+
 ## 📂 المشاريع حسب الفكرة | Projects by theme
 
 > كل المستودعات محتفظة باسمها الأصلي، والتجميع هنا بالموضوع.
